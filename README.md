@@ -1,1 +1,1 @@
-# rollingstone-cover-story-dua-lipa
+https://shoneal.github.io/rollingstone-cover-story-dua-lipa/
